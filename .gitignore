@@ -1,0 +1,8 @@
+node_modules
+dist
+.cache
+# Local design / QA archive (~580 MB). Never needed to run or build the site.
+verification
+*.local
+.DS_Store
+*.tsbuildinfo
